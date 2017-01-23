@@ -6,7 +6,7 @@ Welcome to the kuramoto_model wiki!
 * complex networks
 
 ### with natural frequency distribution including
-* uniform (Gaussian, Cauchy-Lerentzian)
+* uniform (Gaussian, Cauchy-Lorentzian)
 * unimodal
 * bimodal
 * trimodal
